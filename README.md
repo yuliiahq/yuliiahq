@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-<a href="https://www.fluencrs.com/how-we-work/onboarding"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-10-de602a8f.svg"><img src="./.github/assets/light/vibe-10-97b9a545.svg" alt="Creator onboarding: Self-serve onboarding so new creators get started without a call." width="49%"></picture></a>
+<a href="https://www.fluencrs.com/how-we-work#onboarding"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-10-de602a8f.svg"><img src="./.github/assets/light/vibe-10-97b9a545.svg" alt="Creator onboarding: Self-serve onboarding so new creators get started without a call." width="49%"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-11-eb02ef98.svg"><img src="./.github/assets/light/vibe-11-f98b7cfd.svg" alt="AI skills library: Versioned agents and skills, distributed to the whole team automatically." width="49%"></picture>
 </p>
 
