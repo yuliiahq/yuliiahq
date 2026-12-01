@@ -14,7 +14,7 @@
 - Six years in influencer, creator & partnerships marketing - intern, team lead, now marketing engineer. I did the work by hand first, which is exactly why I know what's worth automating.
 - At [Kittl](https://www.kittl.com) I turned our creator program into a system - the CRM and the workflows that run it, an inbox engine that drafts every reply, a rate engine that prices each creator, a weekly dashboard that shows what's working, and much more behind the scenes.
 - I run an AI skills library - versioned agents and skills that reach the whole team automatically, so nobody's stuck copy-pasting prompts.
-- On the side, I co-run **Fluencrs** with Hakon - we help influencer marketing teams swap manual work for AI systems. **[See all 7 systems →](https://www.fluencrs.com/how-we-work#overview)**
+- On the side, I co-run **Fluencrs** with [Hakon](https://github.com/hakon-junge) - we help influencer marketing teams swap manual work for AI systems. **[See all 7 systems →](https://www.fluencrs.com/how-we-work#overview)**
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-5-34b21527.svg"><img src="./.github/assets/light/vibe-5-afeb04ba.svg" alt=""></picture></p>
 
