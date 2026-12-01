@@ -1,68 +1,45 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-0-a6b26961.svg"><img src="./.github/assets/light/vibe-0-c8a19549.svg" alt="Yuliia Maryniak — Marketing Engineer"></picture></p>
 
-# Hi, I'm Yuliia 👋
+<p align="center">
+<a href="https://yuliia-cv.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-1-9c277b18.svg"><img src="./.github/assets/light/vibe-1-6fa07991.svg" alt="Interactive CV" width="176" height="46"></picture></a>
+<a href="https://www.linkedin.com/in/yuliiamaryniak/"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-2-35856d24.svg"><img src="./.github/assets/light/vibe-2-fc19a500.svg" alt="LinkedIn" width="176" height="46"></picture></a>
+<a href="https://yuliiahq.substack.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-3-ec604608.svg"><img src="./.github/assets/light/vibe-3-e3d02103.svg" alt="Substack" width="176" height="46"></picture></a>
+<a href="https://www.fluencrs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-4-95f227ee.svg"><img src="./.github/assets/light/vibe-4-80f71e1c.svg" alt="Fluencrs" width="176" height="46"></picture></a>
+</p>
 
-### 🛠️ Influencer Marketing Engineer @ Kittl · Berlin 🇩🇪
+### About
 
-**I run influencer marketing as an engineering discipline** —<br/>
-building the systems, dashboards, and automations a creator program actually runs on.
+**I run marketing as an engineering discipline.** Instead of doing everything by hand, I build the automations, dashboards and AI workflows that let a program scale without adding headcount. My deepest expertise is in creator and influencer marketing.
 
-<br/>
+- Six years in influencer, creator & partnerships marketing - intern, team lead, now marketing engineer. I did the work by hand first, which is exactly why I know what's worth automating.
+- At [Kittl](https://www.kittl.com) I turned our creator program into a system - the CRM and the workflows that run it, an inbox engine that drafts every reply, a rate engine that prices each creator, a weekly dashboard that shows what's working, and much more behind the scenes.
+- I run an AI skills library - versioned agents and skills that reach the whole team automatically, so nobody's stuck copy-pasting prompts.
+- On the side, I co-run **Fluencrs** with Hakon - we help influencer marketing teams swap manual work for AI systems. **[See all 7 systems →](https://www.fluencrs.com/how-we-work#overview)**
 
-[![View my interactive CV](https://img.shields.io/badge/📄%20View%20my%20interactive%20CV-6D28D9?style=for-the-badge)](https://yuliia-cv.vercel.app)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-5-34b21527.svg"><img src="./.github/assets/light/vibe-5-afeb04ba.svg" alt=""></picture></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuliiamaryniak/)
-[![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://yuliiahq.substack.com/)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-6-ff884c39.svg"><img src="./.github/assets/light/vibe-6-8f0504cc.svg" alt="6+ yrs creator &amp; partnerships marketing · 7+ creator-program systems built · Intern → Engineer career path"></picture></p>
 
-</div>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-7-f18b84e8.svg"><img src="./.github/assets/light/vibe-7-bc59c118.svg" alt=""></picture></p>
 
----
+### Featured work
 
-### 👩‍💻 About me
+<p align="center">
+<a href="https://www.fluencrs.com/how-we-work#crm"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-8-d2c62b72.svg"><img src="./.github/assets/light/vibe-8-1a7d0b0b.svg" alt="CRM &amp; inbox automations: Every creator reply drafted in your voice, and contact, deal, post and boost kept in sync on their own." width="49%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-9-0dce49ac.svg"><img src="./.github/assets/light/vibe-9-13de1592.svg" alt="Weekly performance dashboard: Creator performance every week, in a view leadership actually reads." width="49%"></picture>
+</p>
 
-- 🔧 I build the internal tooling behind a creator program — an in-house **affiliate platform** (data model → attribution → payouts), a **weekly performance dashboard** web app, and self-serve **creator-onboarding** automations.
-- 🤖 I run the team's **AI skills library** — versioned agents & skills, auto-distributed to everyone, so the whole team ships faster.
-- 📊 I turn messy attribution into decisions leadership can act on.
-- 🌍 Six years in influencer, creator & partnerships marketing — grew from intern to team lead to engineer.
-- 💬 Ask me about the **creator economy, attribution, marketing automation**, and running marketing like a product team.
+<p align="center">
+<a href="https://www.fluencrs.com/how-we-work/onboarding"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-10-de602a8f.svg"><img src="./.github/assets/light/vibe-10-97b9a545.svg" alt="Creator onboarding: Self-serve onboarding so new creators get started without a call." width="49%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-11-eb02ef98.svg"><img src="./.github/assets/light/vibe-11-f98b7cfd.svg" alt="AI skills library: Versioned agents and skills, distributed to the whole team automatically." width="49%"></picture>
+</p>
 
-<br/>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-12-34b21527.svg"><img src="./.github/assets/light/vibe-12-afeb04ba.svg" alt=""></picture></p>
 
-### 🧰 Tools & tech
+### Stack
 
-**Data & Analytics**
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-13-05c98c83.svg"><img src="./.github/assets/light/vibe-13-4c272543.svg" alt="Stack: BigQuery, SQL, Metabase, GA4, HubSpot, Make.com, Notion, Linear, Claude Code, Cloudflare Workers, GitHub, Lovable"></picture></p>
 
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
-![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+<p align="center"><a href="https://yuliiahq.substack.com/p/from-influencer-marketing-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-14-5be8d5fa.svg"><img src="./.github/assets/light/vibe-14-daa66eee.svg" alt="Latest writing: From Influencer Marketing Manager to Influencer Marketing Engineer"></picture></a></p>
 
-**CRM · Ops · Automation**
-
-![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
-![Make](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white)
-
-**Build & AI**
-
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable-FF4785?style=for-the-badge&logoColor=white)
-
-<br/>
-
-### ✍️ Writing
-
-I write about the shift from Influencer Marketing **Manager** to Influencer Marketing **Engineer** — the mindset, the systems, and the tooling behind it.
-
-- 📝 [From Influencer Marketing Manager to Influencer Marketing Engineer](https://yuliiahq.substack.com/p/from-influencer-marketing-manager)
-- 📬 [More on Substack →](https://yuliiahq.substack.com/)
-
-<div align="center">
-<br/>
-
-**✨ Want the full picture? [Explore my interactive CV →](https://yuliia-cv.vercel.app)**
-
-</div>
+<p align="center"><sub>powered by <a href="https://github.com/Fluencrs/readme-vibe">Fluencrs · readme-vibe</a></sub></p>
