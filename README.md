@@ -22,20 +22,6 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-7-f18b84e8.svg"><img src="./.github/assets/light/vibe-7-bc59c118.svg" alt=""></picture></p>
 
-### Featured work
-
-<p align="center">
-<a href="https://www.fluencrs.com/how-we-work#crm"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-8-d2c62b72.svg"><img src="./.github/assets/light/vibe-8-1a7d0b0b.svg" alt="CRM &amp; inbox automations: Every creator reply drafted in your voice, and contact, deal, post and boost kept in sync on their own." width="49%"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-9-0dce49ac.svg"><img src="./.github/assets/light/vibe-9-13de1592.svg" alt="Weekly performance dashboard: Creator performance every week, in a view leadership actually reads." width="49%"></picture>
-</p>
-
-<p align="center">
-<a href="https://www.fluencrs.com/how-we-work#onboarding"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-10-de602a8f.svg"><img src="./.github/assets/light/vibe-10-97b9a545.svg" alt="Creator onboarding: Self-serve onboarding so new creators get started without a call." width="49%"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-11-eb02ef98.svg"><img src="./.github/assets/light/vibe-11-f98b7cfd.svg" alt="AI skills library: Versioned agents and skills, distributed to the whole team automatically." width="49%"></picture>
-</p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-12-34b21527.svg"><img src="./.github/assets/light/vibe-12-afeb04ba.svg" alt=""></picture></p>
-
 ### Stack
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/dark/vibe-13-05c98c83.svg"><img src="./.github/assets/light/vibe-13-4c272543.svg" alt="Stack: BigQuery, SQL, Metabase, GA4, HubSpot, Make.com, Notion, Linear, Claude Code, Cloudflare Workers, GitHub, Lovable"></picture></p>
